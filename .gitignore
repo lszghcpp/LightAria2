@@ -1,22 +1,21 @@
-# Xcode
+# Xcode derived data and build artifacts
+DerivedData/
+build/
 *.xcuserdata
-*.xcworkspace
 *.xccheckout
-*.xcodeproj/*.xcuserdatad
-*.xcodeproj/project.xcworkspace/contents.xcworkspacedata
-*.xcodeproj/project.xcworkspace/xcuserdata
-*.xcodeproj/xcuserdata
-*.mode1v3
-*.mode2v3
 *.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
 *.perspectivev3
-*.suo
-*.ntvs*
-*.nproj
-*.sln
-*.pyc
-DerivedData
-build
+!default.perspectivev3
+
+# Xcode workspace settings
+*.xcodeproj/*.xcuserdatad
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.xcworkspace/xcuserdata
 
 # macOS
 .DS_Store
@@ -48,3 +47,10 @@ fastlane/test_output
 
 # Other
 *.log
+*.swp
+*.swo
+*~
+
+# Local configuration (adjust as needed)
+.xcconfig.local
+*.local
