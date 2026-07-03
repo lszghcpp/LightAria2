@@ -1,0 +1,50 @@
+# Xcode
+*.xcuserdata
+*.xcworkspace
+*.xccheckout
+*.xcodeproj/*.xcuserdatad
+*.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+*.mode1v3
+*.mode2v3
+*.pbxuser
+*.perspectivev3
+*.suo
+*.ntvs*
+*.nproj
+*.sln
+*.pyc
+DerivedData
+build
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Code Coverage
+*.gcov
+*.gcda
+*.gcno
+
+# Other
+*.log
